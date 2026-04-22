@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "921360650443",
+    "project_id": "miniwalletapp-d1f43",
+    "storage_bucket": "miniwalletapp-d1f43.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:921360650443:android:5ec558f176d42ab2e6cb4e",
+        "android_client_info": {
+          "package_name": "com.miniwalletapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDFbMPggxfXEhOoGRpSzcPYY-pkkFI0X3o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

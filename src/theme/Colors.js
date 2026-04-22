@@ -1,0 +1,17 @@
+export const Colors = {
+    primary: '#6200EE',
+    secondary: '#03DAC6',
+    background: '#FFFFFF',
+    surface: '#F9F9F9',
+    error: '#B00020',
+    text: '#000000',
+    placeholder: '#999999',
+    border: '#DDDDDD',
+    white: '#FFFFFF',
+    black: '#000000',
+    green: '#4CAF50',
+    red: '#F44336',
+    gray: "#666666",
+    rgb: (r, g, b) => `rgba(${r}, ${g}, ${b})`,
+    rgba: (r, g, b, a) => `rgba(${r}, ${g}, ${b}, ${a})`,
+};
